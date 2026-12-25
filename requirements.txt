@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+plotly
+sqlalchemy
+faker
+bcrypt
+reportlab
+xgboost
